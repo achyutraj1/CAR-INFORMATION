@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Car Information",
+  "description": "An application that provides detailed information about cars using their year, make, and model.",
+  "requestFramePermissions": []
+}
